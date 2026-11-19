@@ -8,6 +8,9 @@
 <meta property="og:title" content="吳俊誠｜只要還能賣出一張票">
 <meta property="og:description" content="全美戲院第二代、赤嵌朋派商圈發展協會創會理事長">
 <meta property="og:image" content="images/R02-hero.webp">
+<link rel="preload" as="image" href="images/R02-hero.webp" fetchpriority="high">
+<link rel="preload" as="image" href="images/R03.webp">
+<script>document.documentElement.classList.add('js')</script>
 <style>
 *{box-sizing:border-box;margin:0;padding:0}
 :root{--ink:#1c1411;--ink2:#2a1d18;--cream:#f4e7cd;--paper:#efe0c2;--red:#b5352b;--red2:#8e241d;--teal:#2d6a66;--gold:#e3ab3c;--muted:#cdb994;--brown:#5a3b2a}
@@ -17,7 +20,7 @@ img{max-width:100%;height:auto;display:block}
 a{color:inherit}
 .serif{font-family:"Noto Serif TC","Songti TC","PMingLiU",serif}
 .wrap{max-width:1180px;margin:0 auto;padding:0 28px}
-section{position:relative;padding:110px 0;scroll-margin-top:66px}
+section{position:relative;padding:76px 0;scroll-margin-top:66px}
 .kicker{display:inline-block;font-size:20px;letter-spacing:.25em;color:var(--gold);border:2px solid var(--gold);padding:2px 16px;border-radius:4px;margin-bottom:18px}
 h2{font-family:"Noto Serif TC","Songti TC",serif;font-size:clamp(34px,4.4vw,52px);line-height:1.3;margin-bottom:22px;color:var(--cream)}
 h3{font-size:26px;line-height:1.45}
@@ -56,7 +59,7 @@ nav ul a:hover{color:var(--gold)}
 .poster figcaption{color:var(--ink);font-size:20px;padding:10px 4px 14px;text-align:center;font-weight:700}
 .ph-slot{aspect-ratio:4/5;display:flex;align-items:center;justify-content:center;text-align:center;background:repeating-linear-gradient(45deg,#3a2a22,#3a2a22 14px,#33241d 14px,#33241d 28px);color:var(--cream);font-size:22px;padding:20px}
 /* tickets */
-.tickets{background:var(--ink2);padding:80px 0}
+.tickets{background:var(--ink2);padding:56px 0}
 .tk-row{display:grid;grid-template-columns:repeat(4,1fr);gap:22px}
 .ticket{position:relative;background:var(--paper);color:var(--ink);padding:26px 22px 22px 22px;border-radius:8px;text-align:center;transition:transform .3s}
 .ticket:before,.ticket:after{content:"";position:absolute;top:50%;width:28px;height:28px;margin-top:-14px;border-radius:50%;background:var(--ink2)}
@@ -74,7 +77,7 @@ nav ul a:hover{color:var(--gold)}
 .frame .yr{font-family:"Noto Serif TC",serif;font-size:36px;color:var(--gold);line-height:1.2}
 .frame p{font-size:21px}
 .frame .src{font-size:20px;color:var(--muted)}
-.film-imgs{display:grid;grid-template-columns:1fr 1fr;gap:24px;margin-top:44px}
+.film-imgs{display:grid;grid-template-columns:1fr 1fr;gap:24px;margin-top:36px}
 .film-imgs figure{position:relative;border:6px solid #000;border-radius:4px;overflow:hidden}
 .film-imgs img{width:100%;aspect-ratio:3/2;object-fit:cover;display:block}
 .rc{font-size:20px;line-height:1.5;padding:10px 14px 12px;background:#1b1310;color:var(--cream)}
@@ -84,7 +87,8 @@ nav ul a:hover{color:var(--gold)}
 .kv .rc{background:#fff8ea;color:var(--ink)}
 /* craft */
 .craft{background:linear-gradient(180deg,var(--ink) 0%,#2b1a14 100%)}
-.craft-grid{display:grid;grid-template-columns:1fr 1fr;gap:50px;align-items:center}
+.craft-grid{display:grid;grid-template-columns:1fr 1fr;gap:50px;align-items:start}
+.craft-grid>figure{margin-top:8px}
 .craft figure{position:relative;border-radius:6px;overflow:hidden;box-shadow:0 20px 40px rgba(0,0,0,.5)}
 .craft blockquote{font-family:"Noto Serif TC",serif;font-size:28px;line-height:1.6;margin:26px 0;padding:20px 24px;background:rgba(244,231,205,.08);border-radius:6px;border-left:6px solid var(--gold)}
 /* works */
@@ -96,6 +100,8 @@ nav ul a:hover{color:var(--gold)}
 .wk:hover{transform:translate(-3px,-3px);box-shadow:11px 11px 0 var(--red)}
 .wk figure{position:relative}
 .wk img{width:100%;aspect-ratio:16/10;object-fit:cover}
+.wk img.aiimg{filter:sepia(.5) saturate(.55) contrast(.92) brightness(.92)}
+.wk figure:has(.aiimg):after{content:"";position:absolute;inset:0;pointer-events:none;box-shadow:inset 0 0 60px rgba(40,24,16,.55)}
 .wk .bd{padding:20px 22px 24px}
 .wk .tag{font-size:20px;color:var(--teal);font-weight:700}
 .wk h3{margin:4px 0 8px}
@@ -104,13 +110,13 @@ nav ul a:hover{color:var(--gold)}
 .wk .noimg small{font-family:"Noto Sans TC",sans-serif;font-size:20px;letter-spacing:.3em;color:var(--gold);text-shadow:none}
 /* map */
 .mapsec{background:#1f2b29}
-.map-grid{display:grid;grid-template-columns:1.25fr .75fr;gap:40px;align-items:start;margin-top:30px}
+.map-grid{display:grid;grid-template-columns:1.25fr .75fr;gap:40px;align-items:start;margin-top:24px}
 .map{position:relative;background:#efe0c2;border-radius:8px;border:4px solid var(--gold);overflow:hidden}
 .map{aspect-ratio:5/4}
 .map svg{position:absolute;inset:0;width:100%;height:100%}
-.st{position:absolute;font-size:20px;font-weight:700;color:#3a2a22;line-height:1.25;background:rgba(239,224,194,.85);padding:0 6px;border-radius:4px}
+.st{position:absolute;font-size:22px;font-weight:800;color:#1c1411;line-height:1.25;background:rgba(255,248,234,.96);padding:2px 8px;border-radius:4px;border:2px solid #8d7457}
 .st.v{text-align:center}
-.st.s{color:#5a3b2a;font-weight:500}
+.st.s{color:#2a1d18;font-weight:700;border-color:#b9a27a}
 .st.cap{right:18%;top:20%}
 .pin{position:absolute;transform:translate(-50%,-50%);background:none;border:0;cursor:pointer;display:flex;align-items:center;gap:6px;font:inherit;padding:0;color:#8e241d}
 .pin i{width:28px;height:28px;border-radius:50%;background:var(--red);border:4px solid #fff;box-shadow:0 0 0 0 rgba(181,53,43,.6);flex:none;transition:transform .2s}
@@ -120,32 +126,43 @@ nav ul a:hover{color:var(--gold)}
 .pin.p-r{transform:translate(-14px,-50%)}
 .pin.p-l{transform:translate(calc(-100% + 14px),-50%);flex-direction:row-reverse}
 .pin.p-b{transform:translate(-50%,-14px);flex-direction:column}
-.info{background:var(--paper);color:var(--ink);border-radius:8px;padding:26px;min-height:300px}
+.info{background:var(--paper);color:var(--ink);border-radius:8px;padding:26px}
 .info h3{color:var(--red2)}
 .info p{font-size:21px;margin-top:10px}
 .routes{display:flex;flex-wrap:wrap;gap:12px;margin-top:22px}
 .routes span{font-size:20px;padding:6px 16px;border-radius:30px;border:2px solid var(--gold);color:var(--gold)}
 /* quotes */
-.quotes{background:var(--red2);padding:90px 0}
+.quotes{background:var(--red2);padding:64px 0}
 .q-grid{display:grid;grid-template-columns:repeat(3,1fr);gap:26px}
 .q{background:rgba(0,0,0,.2);border:2px solid rgba(244,231,205,.4);border-radius:8px;padding:30px 26px}
 .q p{font-family:"Noto Serif TC",serif;font-size:27px;line-height:1.55}
 .q small{display:block;font-size:20px;color:#f1cfb8;margin-top:14px}
 /* media */
-.media{background:var(--ink)}
-.m-grid{display:grid;grid-template-columns:repeat(3,1fr);gap:22px;margin-top:36px}
-.m{display:block;text-decoration:none;background:var(--ink2);border:2px solid #3e2d24;border-radius:8px;padding:22px 24px;transition:border-color .2s,transform .2s}
+.media{background:var(--ink);padding-bottom:40px}
+.m-grid{display:grid;grid-template-columns:repeat(3,1fr);gap:22px;margin-top:30px}
+.m{position:relative;display:flex;flex-direction:column;text-decoration:none;background:var(--ink2);border:2px solid #3e2d24;border-left:10px solid var(--mc,#b5352b);border-radius:8px;padding:20px 22px 20px;transition:border-color .2s,transform .2s;overflow:hidden}
 .m:hover{border-color:var(--gold);transform:translateY(-3px)}
-.m .meta{font-size:20px;color:var(--gold)}
-.m h3{font-size:23px;margin:6px 0 8px}
+.m .mh{display:flex;align-items:center;justify-content:space-between;gap:10px;margin-bottom:10px}
+.m .badge{font-size:20px;font-weight:800;line-height:1.3;padding:4px 12px;border-radius:4px;background:var(--mc,#b5352b);color:#fff;letter-spacing:.06em;white-space:nowrap}
+.m .yr{font-family:"Noto Serif TC",serif;font-size:34px;line-height:1;color:var(--gold);font-weight:700;white-space:nowrap}
+.m .yr.t{font-size:20px;font-family:inherit;border:2px solid var(--gold);padding:3px 10px;border-radius:30px}
+.m .dt{font-size:20px;color:var(--muted);white-space:nowrap}
+.m h3{font-size:23px;margin:2px 0 8px;color:var(--cream)}
 .m p{font-size:20px;color:var(--muted);line-height:1.6}
+.m .go{margin-top:auto;padding-top:10px;font-size:20px;color:var(--gold);font-weight:700}
 /* photos */
-.photos{background:#120d0b}
-.pw-grid{columns:3;column-gap:18px;margin-top:36px}
-.pw{break-inside:avoid;margin-bottom:18px;background:var(--paper);padding:10px 10px 0;border-radius:4px}
-.pw button{border:0;padding:0;background:none;cursor:zoom-in;display:block;width:100%}
-.pw img{width:100%;height:auto}
+.photos{background:var(--ink);padding-top:40px}
+.photos .wrap.wide{max-width:1380px}
+.pw-grid{display:grid;grid-template-columns:repeat(12,1fr);gap:18px;margin-top:30px}
+.pw{grid-column:span 4;background:var(--paper);padding:10px 10px 0;border-radius:4px;display:flex;flex-direction:column}
+.pw.w7{grid-column:span 7}.pw.w5{grid-column:span 5}
+.pw button{border:0;padding:0;background:#2a1d18;cursor:zoom-in;display:block;width:100%}
+.pw img{width:100%;height:clamp(240px,24vw,340px);object-fit:cover}
+.pw.w7 img,.pw.w5 img{height:clamp(260px,28vw,400px)}
+.pw button{overflow:hidden}
+.pw img.zoom{transform:scale(1.75);transform-origin:0% 62%}
 .pw figcaption{color:var(--ink);font-size:20px;padding:8px 4px 10px;line-height:1.5}
+.nw{white-space:nowrap}
 .lb{position:fixed;inset:0;background:rgba(0,0,0,.9);z-index:100;display:none;align-items:center;justify-content:center;flex-direction:column;padding:20px}
 .lb.on{display:flex}
 .lb img{max-height:80vh;max-width:92vw;object-fit:contain}
@@ -155,15 +172,20 @@ nav ul a:hover{color:var(--gold)}
 .contact{background:var(--paper);color:var(--ink);text-align:center}
 .contact h2{color:var(--ink)}
 .contact .kicker{color:var(--red);border-color:var(--red)}
-.ct-grid{display:grid;grid-template-columns:repeat(3,1fr);gap:22px;margin:36px auto 0;max-width:1000px;text-align:left}
-.ct{background:#fff8ea;border:3px solid var(--ink);border-radius:8px;padding:22px}
-.ct b{display:block;font-size:22px;color:var(--red2)}
-.ct p,.ct a{font-size:20px;word-break:break-all}
-footer{background:#0c0807;color:var(--muted);font-size:20px;padding:40px 0;text-align:center;line-height:1.7}
+.ct-grid{display:grid;grid-template-columns:repeat(3,1fr);gap:22px;margin:32px auto 0;max-width:1100px;text-align:left;align-items:stretch}
+.ct{background:#fff8ea;border:3px solid var(--ink);border-radius:8px;padding:22px;display:flex;flex-direction:column;gap:8px;box-shadow:6px 6px 0 var(--red)}
+.ct b{display:block;font-size:23px;color:var(--red2)}
+.ct p{font-size:20px;line-height:1.6;color:var(--brown)}
+.ct .addr{color:var(--ink);font-weight:700}
+.ct .cb{margin-top:auto;align-self:flex-start;display:inline-block;text-decoration:none;font-size:20px;font-weight:700;padding:8px 18px;border-radius:6px;background:var(--red);color:#fff}
+.ct .cb.t{background:var(--teal)}
+.ct .cb:hover{background:var(--red2)}
+.contact{padding-bottom:64px}
+footer{background:#0c0807;color:#efe0c2;font-size:21px;padding:36px 0;text-align:center;line-height:1.8}
 /* reveal */
-.rv{opacity:0;transform:translateY(30px);transition:opacity .8s,transform .8s}
-.rv.in{opacity:1;transform:none}
-@media (prefers-reduced-motion:reduce){.beam,.bulb{animation:none}.rv{opacity:1;transform:none;transition:none}html{scroll-behavior:auto}}
+.js .rv{opacity:0;transform:translateY(24px);transition:opacity .7s,transform .7s}
+.js .rv.in{opacity:1;transform:none}
+@media (prefers-reduced-motion:reduce){.beam,.bulb{animation:none}.js .rv{opacity:1;transform:none;transition:none}html{scroll-behavior:auto}}
 @media (max-width:960px){
  nav ul{display:none}
  section{padding:80px 0}
@@ -173,7 +195,7 @@ footer{background:#0c0807;color:var(--muted);font-size:20px;padding:40px 0;text-
  .craft-grid,.map-grid,.film-imgs{grid-template-columns:1fr}
  .map{aspect-ratio:3/4}
  .wk-grid,.q-grid,.m-grid,.ct-grid{grid-template-columns:1fr}
- .pw-grid{columns:2}
+ .pw,.pw.w7,.pw.w5{grid-column:span 6}
 }
 @media (max-width:520px){
  .wrap{padding:0 18px}
@@ -181,7 +203,9 @@ footer{background:#0c0807;color:var(--muted);font-size:20px;padding:40px 0;text-
  .tk-row{grid-template-columns:1fr}
  .frame{grid-template-columns:1fr;gap:6px;padding:22px 18px}
  .strip{border-left-width:24px}.strip:before{left:-19px;width:14px}
- .pw-grid{columns:1}
+ .pw,.pw.w7,.pw.w5{grid-column:span 12}
+ .pw img,.pw.w7 img,.pw.w5 img{height:auto;aspect-ratio:3/2}
+ .m .yr{font-size:28px}
  .hero h1{font-size:54px}
  .marquee{gap:10px}
 }
@@ -203,9 +227,9 @@ footer{background:#0c0807;color:var(--muted);font-size:20px;padding:40px 0;text-
    <p class="lead">小學一年級就搬進全美戲院，在手繪看板與放映機的光束下長大。後來他把一間戲院的堅持，擴大成整個赤嵌街區的舞台。</p>
    <div class="btns"><a class="btn" href="#story">看戲院故事</a><a class="btn ghost" href="#map">赤嵌走讀地圖</a></div>
   </div>
-  <figure class="poster rv in"><img src="images/R02-hero.webp" alt="吳俊誠在全美戲院門口舉起手繪看板（中國時報 2016-01-09，黃世麒攝）" width="546" height="683" fetchpriority="high"><figcaption>吳俊誠在全美戲院門口舉起手繪看板（中國時報 2016-01-09，黃世麒攝）</figcaption></figure>
+  <figure class="poster rv in"><img src="images/R02-hero.webp" alt="吳俊誠在全美戲院門口舉起手繪看板（中國時報 2016-01-09，黃世麒攝）" width="546" height="683" fetchpriority="high" loading="eager" decoding="sync"><figcaption>吳俊誠在全美戲院門口舉起手繪看板（中國時報 <span class="nw">2016-01-09</span>，黃世麒攝）</figcaption></figure>
  </div>
- <span class="ai">背景：全美戲院外觀（中華日報 2025-02-11，羅玉如攝）</span>
+ <span class="ai">背景：全美戲院外觀（中華日報 <span class="nw">2025-02-11</span>，羅玉如攝）</span>
 </header>
 
 <section class="tickets" aria-label="重點數字">
@@ -232,14 +256,14 @@ footer{background:#0c0807;color:var(--muted);font-size:20px;padding:40px 0;text-
   </div>
   <div class="film-imgs">
    <figure class="rv"><img src="images/R01.webp" alt="吳俊誠在 TEDxTainan 演講〈戲院和我〉" width="1280" height="720" loading="lazy" style="object-position:50% 20%"><figcaption class="rc">TEDxTainan〈戲院和我〉，他上台講自己在戲院長大的故事（TEDxTainan YouTube 影片畫面）</figcaption></figure>
-   <figure class="rv"><img src="images/R05.webp" alt="顏振發手繪的全美戲院電影票" width="1024" height="683" loading="lazy"><figcaption class="rc">全美戲院的電影票也是顏振發師傅手繪的（中國時報 2016-01-09，黃世麒攝）</figcaption></figure>
+   <figure class="rv"><img src="images/R05.webp" alt="顏振發手繪的全美戲院電影票" width="1024" height="683" loading="lazy"><figcaption class="rc">全美戲院的電影票也是顏振發師傅手繪的（中國時報 <span class="nw">2016-01-09</span>，黃世麒攝）</figcaption></figure>
   </div>
  </div>
 </section>
 
 <section class="craft" id="craft">
  <div class="wrap craft-grid">
-  <figure class="rv"><img src="images/R06.webp" alt="看板師傅顏振發在畫架前作畫" width="1024" height="683" loading="lazy"><figcaption class="rc">看板師傅顏振發在畫架前作畫（中國時報 2016-01-09，黃世麒攝）</figcaption></figure>
+  <figure class="rv"><img src="images/R06.webp" alt="看板師傅顏振發在畫架前作畫" width="1024" height="683" loading="lazy"><figcaption class="rc">看板師傅顏振發在畫架前作畫（中國時報 <span class="nw">2016-01-09</span>，黃世麒攝）</figcaption></figure>
   <div class="rv">
    <span class="kicker">第二幕・手繪看板</span>
    <h2>台灣最後的手繪看板，<br>他不讓它斷線</h2>
@@ -256,13 +280,13 @@ footer{background:#0c0807;color:var(--muted);font-size:20px;padding:40px 0;text-
   <span class="kicker">第三幕・赤嵌朋派</span>
   <h2>把一間戲院，擴大成一整條街的舞台</h2>
   <p class="lead">2020 年 4 月，臺南市赤嵌朋派商圈發展協會成立，吳俊誠擔任創會理事長。「朋派」取台語「澎湃」之音；用「嵌」字，是要和別處的「赤崁」做出區分。</p>
-  <figure class="kv rv"><img src="images/R07.webp" alt="臺南市赤嵌朋派商圈發展協會主視覺" width="800" height="351" loading="lazy"><figcaption class="rc">協會主視覺（自由時報 2020-05-29，吳俊誠提供）</figcaption></figure>
+  <figure class="kv rv"><img src="images/R07.webp" alt="臺南市赤嵌朋派商圈發展協會主視覺" width="800" height="351" loading="lazy"><figcaption class="rc">協會主視覺（自由時報 <span class="nw">2020-05-29</span>，吳俊誠提供）</figcaption></figure>
   <div class="wk-grid">
-   <article class="wk rv"><figure><img src="images/IMG-006.webp" alt="街頭陣頭與市集（AI 示意）" width="1000" height="562" loading="lazy"><span class="ai">AI 示意</span></figure><div class="bd"><p class="tag">2020.10.31 起</p><h3>赤嵌萬神節</h3><p>首屆在全美戲院前封街，他提出「讓東方的神過西方的節」，請來家將團；2026 年已辦到第六屆，會場地標仍是「全美戲院前」。</p></div></article>
+   <article class="wk rv"><figure><img class="aiimg" src="images/IMG-006.webp" alt="街頭陣頭與市集（AI 示意）" width="1000" height="562" loading="lazy"><span class="ai">AI 示意</span></figure><div class="bd"><p class="tag">2020.10.31 起</p><h3>赤嵌萬神節</h3><p>首屆在全美戲院前封街，他提出「讓東方的神過西方的節」，請來家將團；2026 年已辦到第六屆，會場地標仍是「全美戲院前」。</p></div></article>
    <article class="wk rv"><div class="noimg serif" aria-hidden="true"><small>NEW YEAR</small>古蹟放映</div><div class="bd"><p class="tag">2021.12.31</p><h3>赤嵌樓首次跨年放映</h3><p>全美戲院把電影搬進古蹟，放映《秋決》《龍門客棧》，由他做觀影前分享。</p></div></article>
    <article class="wk rv"><figure><img src="images/R04.webp" alt="赤嵌朋派文化走讀導覽" width="1140" height="855" loading="lazy" style="object-position:50% 40%"><span class="ai">今周刊／協會提供</span></figure><div class="bd"><p class="tag">2023.08.12–13</p><h3>導覽員培訓工作坊</h3><p>教田野調查與遊程規劃，為「臺南400」培養在地說故事的人；街區營造計畫也規劃中英日三語散步地圖。</p></div></article>
    <article class="wk rv"><div class="noimg serif" aria-hidden="true"><small>EAST × WEST</small>萬神萬聖</div><div class="bd"><p class="tag">街區營造</p><h3>萬神萬聖，中西合璧</h3><p>結合導覽員培訓、散步地圖與聯合伴手禮；成果發表就辦在全美戲院，立起兩層樓高的形象牆。</p></div></article>
-   <article class="wk rv"><figure><img src="images/IMG-007.webp" alt="古裝走讀巷弄（AI 示意）" width="1000" height="667" loading="lazy"><span class="ai">AI 示意</span></figure><div class="bd"><p class="tag">協會延續</p><h3>生活節與古裝旅拍</h3><p>赤嵌生活節的老派音樂會、從兌悅門出發的古裝中英導覽旅拍，都是協會一路延續下來的街區活動。</p></div></article>
+   <article class="wk rv"><figure><img class="aiimg" src="images/IMG-007.webp" alt="古裝走讀巷弄（AI 示意）" width="1000" height="667" loading="lazy"><span class="ai">AI 示意</span></figure><div class="bd"><p class="tag">協會延續</p><h3>生活節與古裝旅拍</h3><p>赤嵌生活節的老派音樂會、從兌悅門出發的古裝中英導覽旅拍，都是協會一路延續下來的街區活動。</p></div></article>
    <article class="wk rv"><div class="noimg serif" aria-hidden="true"><small>PREFACE</small>推薦序</div><div class="bd"><p class="tag">出版</p><h3>《大井頭畫海報》推薦人</h3><p>以「全美戲院經理」身分為手繪電影海報主題的書寫推薦序，替這門手藝留下文字紀錄。</p></div></article>
   </div>
   <p class="note" style="color:var(--brown);margin-top:30px">來源：自由時報、中華日報、臺南市政府、ETtoday、今周刊、博客來。協會現任理事長已由他人接任，本頁「創會理事長」指首屆。</p>
@@ -311,16 +335,16 @@ footer{background:#0c0807;color:var(--muted);font-size:20px;padding:40px 0;text-
  <div class="wrap">
   <span class="kicker">媒體報導</span>
   <h2>報紙上的全美與赤嵌</h2>
-  <div class="m-grid"><a class="m rv" href="https://www.businesstoday.com.tw/article/category/183031/post/202606170087/" target="_blank" rel="noopener"><p class="meta">今周刊｜2026/06/17</p><h3>赤嵌朋派：一人當選，兩人服務</h3><p>創會理事長吳俊誠是全美戲院第二代，商圈獲全國卓越商圈最佳魅力特色獎。</p></a><a class="m rv" href="https://www.thenewslens.com/article/101975" target="_blank" rel="noopener"><p class="meta">關鍵評論網｜2018/08/23</p><h3>彩繪的溫度：全美戲院師傅手繪電影看板</h3><p>吳經理與顏師傅情同家人，為師傅開設手繪看板研習營。</p></a><a class="m rv" href="https://news.ltn.com.tw/news/life/breakingnews/3337938" target="_blank" rel="noopener"><p class="meta">自由時報｜2020/10</p><h3>首屆赤嵌萬神節 全美戲院前封街</h3><p>「讓東方的神過西方的節」，請來家將團上街。</p></a><a class="m rv" href="https://www.cdns.com.tw/articles/512838" target="_blank" rel="noopener"><p class="meta">中華日報｜2021/12</p><h3>赤嵌樓首次跨年 古蹟放映老電影</h3><p>全美戲院在赤嵌樓放映《秋決》《龍門客棧》。</p></a><a class="m rv" href="https://web.tainan.gov.tw/tnwcdo/News_Content.aspx?n=19945&sms=18798&s=8560034" target="_blank" rel="noopener"><p class="meta">臺南市政府｜2023/08</p><h3>赤嵌朋派導覽員培訓工作坊</h3><p>田調與遊程規劃，為臺南400培養在地導覽員。</p></a><a class="m rv" href="https://www.cdns.com.tw/articles/681473" target="_blank" rel="noopener"><p class="meta">中華日報｜街區營造</p><h3>萬神萬聖成果發表在全美戲院</h3><p>兩層樓高形象牆在全美戲院亮相。</p></a><a class="m rv" href="https://www.upmedia.mg/tw/focus/culture-and-education/223592" target="_blank" rel="noopener"><p class="meta">上報｜2025/02</p><h3>全美戲院 75 歲 暫時熄燈</h3><p>「明天又是新的一天」。</p></a><a class="m rv" href="https://news.tvbs.com.tw/life/2775984" target="_blank" rel="noopener"><p class="meta">TVBS｜2025/02</p><h3>台南全美戲院宣布暫時熄燈</h3><p>老台南人的電影記憶。</p></a><a class="m rv" href="https://www.chinatimes.com/newspapers/20250212000567-260107" target="_blank" rel="noopener"><p class="meta">中時新聞網｜2025/02/12</p><h3>電影元素不能消失</h3><p>吳俊誠談戲院的下一步。</p></a><a class="m rv" href="https://www.merit-times.com.tw/NewsPage.aspx?unid=498993" target="_blank" rel="noopener"><p class="meta">人間福報｜專訪</p><h3>只要還能賣出一張票，就不會關</h3><p>二輪戲院經營者的堅持。</p></a><a class="m rv" href="https://reading.udn.com/read/story/122749/7980843" target="_blank" rel="noopener"><p class="meta">琅琅悅讀｜《老屋顏》</p><h3>全美戲院：陪老戲院過寒冬</h3><p>陽台鑄鐵欄杆藏著電影膠捲盤。</p></a><a class="m rv" href="https://www.books.com.tw/products/0010900333?loc=P_0005_097" target="_blank" rel="noopener"><p class="meta">博客來｜出版</p><h3>《大井頭畫海報》推薦人</h3><p>以全美戲院經理身分撰寫推薦序。</p></a></div>
+  <div class="m-grid"><a class="m rv" style="--mc:#b5352b" href="https://www.businesstoday.com.tw/article/category/183031/post/202606170087/" target="_blank" rel="noopener"><div class="mh"><span class="badge">今周刊</span><span class="yr">2026</span></div><h3>赤嵌朋派：一人當選，兩人服務</h3><p>創會理事長吳俊誠是全美戲院第二代，商圈獲全國卓越商圈最佳魅力特色獎。</p><p class="go"><span class="dt">2026/06/17</span>　讀報導 →</p></a><a class="m rv" style="--mc:#2d6a66" href="https://www.thenewslens.com/article/101975" target="_blank" rel="noopener"><div class="mh"><span class="badge">關鍵評論網</span><span class="yr">2018</span></div><h3>彩繪的溫度：全美戲院師傅手繪電影看板</h3><p>吳經理與顏師傅情同家人，為師傅開設手繪看板研習營。</p><p class="go"><span class="dt">2018/08/23</span>　讀報導 →</p></a><a class="m rv" style="--mc:#1f5fa8" href="https://news.ltn.com.tw/news/life/breakingnews/3337938" target="_blank" rel="noopener"><div class="mh"><span class="badge">自由時報</span><span class="yr">2020</span></div><h3>首屆赤嵌萬神節 全美戲院前封街</h3><p>「讓東方的神過西方的節」，請來家將團上街。</p><p class="go"><span class="dt">2020/10</span>　讀報導 →</p></a><a class="m rv" style="--mc:#8e5a1d" href="https://www.cdns.com.tw/articles/512838" target="_blank" rel="noopener"><div class="mh"><span class="badge">中華日報</span><span class="yr">2021</span></div><h3>赤嵌樓首次跨年 古蹟放映老電影</h3><p>全美戲院在赤嵌樓放映《秋決》《龍門客棧》。</p><p class="go"><span class="dt">2021/12</span>　讀報導 →</p></a><a class="m rv" style="--mc:#4d7a2e" href="https://web.tainan.gov.tw/tnwcdo/News_Content.aspx?n=19945&sms=18798&s=8560034" target="_blank" rel="noopener"><div class="mh"><span class="badge">臺南市政府</span><span class="yr">2023</span></div><h3>赤嵌朋派導覽員培訓工作坊</h3><p>田調與遊程規劃，為臺南400培養在地導覽員。</p><p class="go"><span class="dt">2023/08</span>　讀報導 →</p></a><a class="m rv" style="--mc:#8e5a1d" href="https://www.cdns.com.tw/articles/681473" target="_blank" rel="noopener"><div class="mh"><span class="badge">中華日報</span><span class="yr t">街區營造</span></div><h3>萬神萬聖成果發表在全美戲院</h3><p>兩層樓高形象牆在全美戲院亮相。</p><p class="go">讀報導 →</p></a><a class="m rv" style="--mc:#7a2e6b" href="https://www.upmedia.mg/tw/focus/culture-and-education/223592" target="_blank" rel="noopener"><div class="mh"><span class="badge">上報</span><span class="yr">2025</span></div><h3>全美戲院 75 歲 暫時熄燈</h3><p>「明天又是新的一天」。</p><p class="go"><span class="dt">2025/02</span>　讀報導 →</p></a><a class="m rv" style="--mc:#2b4a8e" href="https://news.tvbs.com.tw/life/2775984" target="_blank" rel="noopener"><div class="mh"><span class="badge">TVBS</span><span class="yr">2025</span></div><h3>台南全美戲院宣布暫時熄燈</h3><p>老台南人的電影記憶。</p><p class="go"><span class="dt">2025/02</span>　讀報導 →</p></a><a class="m rv" style="--mc:#a8301f" href="https://www.chinatimes.com/newspapers/20250212000567-260107" target="_blank" rel="noopener"><div class="mh"><span class="badge">中時新聞網</span><span class="yr">2025</span></div><h3>電影元素不能消失</h3><p>吳俊誠談戲院的下一步。</p><p class="go"><span class="dt">2025/02/12</span>　讀報導 →</p></a><a class="m rv" style="--mc:#6b5a1f" href="https://www.merit-times.com.tw/NewsPage.aspx?unid=498993" target="_blank" rel="noopener"><div class="mh"><span class="badge">人間福報</span><span class="yr t">專訪</span></div><h3>只要還能賣出一張票，就不會關</h3><p>二輪戲院經營者的堅持。</p><p class="go">讀報導 →</p></a><a class="m rv" style="--mc:#3c7a74" href="https://reading.udn.com/read/story/122749/7980843" target="_blank" rel="noopener"><div class="mh"><span class="badge">琅琅悅讀</span><span class="yr t">《老屋顏》</span></div><h3>全美戲院：陪老戲院過寒冬</h3><p>陽台鑄鐵欄杆藏著電影膠捲盤。</p><p class="go">讀報導 →</p></a><a class="m rv" style="--mc:#5a3b2a" href="https://www.books.com.tw/products/0010900333?loc=P_0005_097" target="_blank" rel="noopener"><div class="mh"><span class="badge">博客來</span><span class="yr t">出版</span></div><h3>《大井頭畫海報》推薦人</h3><p>以全美戲院經理身分撰寫推薦序。</p><p class="go">讀報導 →</p></a></div>
  </div>
 </section>
 
 <section class="photos" id="photos">
- <div class="wrap">
+ <div class="wrap wide">
   <span class="kicker">照片牆</span>
   <h2>戲院內外的真實時刻</h2>
   <p class="lead">以下皆為媒體報導或公開影片中的真實照片，點一下可放大。</p>
-  <div class="pw-grid"><figure class="pw rv"><button type="button" aria-label="放大：吳俊誠在全美戲院門口，身後是戲院招牌與手繪看板"><img src="images/R02.webp" alt="吳俊誠在全美戲院門口，身後是戲院招牌與手繪看板" width="1024" height="683" loading="lazy"></button><figcaption>吳俊誠在全美戲院門口，身後是戲院招牌與手繪看板（中國時報 2016-01-09，黃世麒攝）</figcaption></figure><figure class="pw rv"><button type="button" aria-label="放大：吳俊誠在 TEDxTainan 演講〈戲院和我〉"><img src="images/R01.webp" alt="吳俊誠在 TEDxTainan 演講〈戲院和我〉" width="1280" height="720" loading="lazy"></button><figcaption>吳俊誠在 TEDxTainan 演講〈戲院和我〉（TEDxTainan YouTube 影片畫面）</figcaption></figure><figure class="pw rv"><button type="button" aria-label="放大：全美戲院外觀與整排手繪電影看板"><img src="images/R03.webp" alt="全美戲院外觀與整排手繪電影看板" width="1024" height="768" loading="lazy"></button><figcaption>全美戲院外觀與整排手繪電影看板（中華日報 2025-02-11，羅玉如攝）</figcaption></figure><figure class="pw rv"><button type="button" aria-label="放大：看板師傅顏振發在畫架前作畫"><img src="images/R06.webp" alt="看板師傅顏振發在畫架前作畫" width="1024" height="683" loading="lazy"></button><figcaption>看板師傅顏振發在畫架前作畫（中國時報 2016-01-09，黃世麒攝）</figcaption></figure><figure class="pw rv"><button type="button" aria-label="放大：顏振發手繪的全美戲院電影票"><img src="images/R05.webp" alt="顏振發手繪的全美戲院電影票" width="1024" height="683" loading="lazy"></button><figcaption>顏振發手繪的全美戲院電影票（中國時報 2016-01-09，黃世麒攝）</figcaption></figure><figure class="pw rv"><button type="button" aria-label="放大：赤嵌朋派文化走讀導覽，一行人在廟埕抬頭看建築"><img src="images/R04.webp" alt="赤嵌朋派文化走讀導覽，一行人在廟埕抬頭看建築" width="1140" height="855" loading="lazy"></button><figcaption>赤嵌朋派文化走讀導覽，一行人在廟埕抬頭看建築（今周刊 2026-06-17，臺南市赤嵌朋派商圈發展協會提供）</figcaption></figure><figure class="pw rv"><button type="button" aria-label="放大：臺南市赤嵌朋派商圈發展協會主視覺"><img src="images/R07.webp" alt="臺南市赤嵌朋派商圈發展協會主視覺" width="800" height="351" loading="lazy"></button><figcaption>臺南市赤嵌朋派商圈發展協會主視覺（自由時報 2020-05-29，吳俊誠提供）</figcaption></figure></div>
+  <div class="pw-grid"><figure class="pw rv w7"><button type="button" aria-label="放大：吳俊誠在 TEDxTainan 演講〈戲院和我〉"><img src="images/R01.webp" alt="吳俊誠在 TEDxTainan 演講〈戲院和我〉" width="1280" height="720" loading="lazy"></button><figcaption>吳俊誠在 TEDxTainan 演講〈戲院和我〉（TEDxTainan YouTube 影片畫面）</figcaption></figure><figure class="pw rv w5"><button type="button" aria-label="放大：全美戲院外觀與整排手繪電影看板"><img src="images/R03.webp" alt="全美戲院外觀與整排手繪電影看板" width="1024" height="768" loading="lazy"></button><figcaption>全美戲院外觀與整排手繪電影看板（中華日報 <span class="nw">2025-02-11</span>，羅玉如攝）</figcaption></figure><figure class="pw rv "><button type="button" aria-label="放大：看板師傅顏振發在畫架前作畫"><img src="images/R06.webp" alt="看板師傅顏振發在畫架前作畫" width="1024" height="683" loading="lazy"></button><figcaption>看板師傅顏振發在畫架前作畫（中國時報 <span class="nw">2016-01-09</span>，黃世麒攝）</figcaption></figure><figure class="pw rv "><button type="button" aria-label="放大：顏振發手繪的全美戲院電影票"><img src="images/R05.webp" alt="顏振發手繪的全美戲院電影票" width="1024" height="683" loading="lazy"></button><figcaption>顏振發手繪的全美戲院電影票（中國時報 <span class="nw">2016-01-09</span>，黃世麒攝）</figcaption></figure><figure class="pw rv "><button type="button" aria-label="放大：赤嵌朋派文化走讀導覽，一行人在廟埕抬頭看建築"><img src="images/R04.webp" alt="赤嵌朋派文化走讀導覽，一行人在廟埕抬頭看建築" width="1140" height="855" loading="lazy"></button><figcaption>赤嵌朋派文化走讀導覽，一行人在廟埕抬頭看建築（今周刊 <span class="nw">2026-06-17</span>，臺南市赤嵌朋派商圈發展協會提供）</figcaption></figure><figure class="pw rv w7"><button type="button" aria-label="放大：全美戲院門口整排手繪電影看板（局部）"><img class="zoom" src="images/R02.webp" alt="全美戲院門口整排手繪電影看板（局部）" width="1024" height="683" loading="lazy"></button><figcaption>全美戲院門口整排手繪電影看板（局部）（中國時報 <span class="nw">2016-01-09</span>，黃世麒攝）</figcaption></figure><figure class="pw rv w5"><button type="button" aria-label="放大：臺南市赤嵌朋派商圈發展協會主視覺"><img src="images/R07.webp" alt="臺南市赤嵌朋派商圈發展協會主視覺" width="800" height="351" loading="lazy"></button><figcaption>臺南市赤嵌朋派商圈發展協會主視覺（自由時報 <span class="nw">2020-05-29</span>，吳俊誠提供）</figcaption></figure></div>
  </div>
 </section>
 
@@ -330,9 +354,9 @@ footer{background:#0c0807;color:var(--muted);font-size:20px;padding:40px 0;text-
   <h2>想一起讓赤嵌更澎湃？</h2>
   <p class="lead" style="margin:0 auto;color:var(--brown)">商圈合作、走讀導覽與活動洽詢，可先透過協會官方管道聯繫。</p>
   <div class="ct-grid">
-   <div class="ct"><b>赤嵌朋派商圈官網</b><a href="https://chihkanfriends.com.tw/" target="_blank" rel="noopener">chihkanfriends.com.tw</a></div>
-   <div class="ct"><b>赤嵌朋派 Facebook</b><a href="https://www.facebook.com/Chihkanfriends/" target="_blank" rel="noopener">facebook.com/Chihkanfriends</a></div>
-   <div class="ct"><b>全美戲院</b><p>臺南市中西區永福路二段 187 號<br>個人電話／Email：待確認</p></div>
+   <div class="ct"><b>赤嵌朋派商圈官網</b><p>商圈店家、小旅行路線與活動資訊</p><p>chihkanfriends.com.tw</p><a class="cb" href="https://chihkanfriends.com.tw/" target="_blank" rel="noopener">前往官網</a></div>
+   <div class="ct"><b>赤嵌朋派 Facebook</b><p>萬神節、生活節等活動公告與最新消息</p><p>facebook.com/Chihkanfriends</p><a class="cb" href="https://www.facebook.com/Chihkanfriends/" target="_blank" rel="noopener">看粉絲專頁</a></div>
+   <div class="ct"><b>全美戲院</b><p class="addr">臺南市中西區永福路二段 187 號</p><p>位在赤嵌朋派商圈內；個人電話／Email 待確認</p><a class="cb t" href="https://www.google.com/maps/search/?api=1&amp;query=%E5%85%A8%E7%BE%8E%E6%88%B2%E9%99%A2+%E8%87%BA%E5%8D%97%E5%B8%82%E4%B8%AD%E8%A5%BF%E5%8D%80%E6%B0%B8%E7%A6%8F%E8%B7%AF%E4%BA%8C%E6%AE%B5187%E8%99%9F" target="_blank" rel="noopener">開啟地圖</a></div>
   </div>
  </div>
 </section>
@@ -353,6 +377,8 @@ document.querySelectorAll('.pin').forEach(p=>{p.addEventListener('click',()=>{do
 document.querySelector('.pin').classList.add('on');
 const io=new IntersectionObserver(es=>es.forEach(e=>{if(e.isIntersecting){e.target.classList.add('in');io.unobserve(e.target)}}),{threshold:.12});
 document.querySelectorAll('.rv').forEach(el=>io.observe(el));
+setTimeout(()=>document.querySelectorAll('.rv:not(.in)').forEach(el=>{const r=el.getBoundingClientRect();if(r.top<innerHeight*1.5)el.classList.add('in')}),300);
+addEventListener('beforeprint',()=>document.querySelectorAll('.rv').forEach(el=>el.classList.add('in')));
 document.querySelectorAll('[data-n]').forEach(el=>{const t=+el.dataset.n;const o=new IntersectionObserver(es=>{if(es[0].isIntersecting){o.disconnect();if(matchMedia('(prefers-reduced-motion:reduce)').matches)return;let s=null;const st=t>100?t-60:0;const step=ts=>{s=s||ts;const k=Math.min(1,(ts-s)/1200);el.textContent=Math.round(st+(t-st)*k);if(k<1)requestAnimationFrame(step)};requestAnimationFrame(step)}});o.observe(el)});
 const LB=document.getElementById('lb');
 document.querySelectorAll('.pw button').forEach(b=>b.addEventListener('click',()=>{const i=b.querySelector('img');lbi.src=i.src;lbi.alt=i.alt;lbc.textContent=b.parentElement.querySelector('figcaption').textContent;LB.classList.add('on')}));
